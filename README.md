@@ -20,7 +20,6 @@ I turn fragile, manual setups into automated, repeatable infrastructure.
 ```yaml
 name: Abdullah Sameh
 role: DevOps Engineer
-location: Egypt 🇪🇬
 education: Computer Science @ Minoufia University
 certified:
   - AWS Solutions Architect – Associate
